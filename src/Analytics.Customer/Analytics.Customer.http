@@ -1,0 +1,6 @@
+@Analytics.Customer_HostAddress = http://localhost:5123
+
+GET {{Analytics.Customer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

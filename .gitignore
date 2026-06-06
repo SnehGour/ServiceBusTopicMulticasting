@@ -1,0 +1,92 @@
+# Build results
+
+bin/
+obj/
+
+# Visual Studio
+
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+
+.idea/
+
+# VS Code
+
+.vscode/
+
+# Test Results
+
+TestResults/
+
+# NuGet
+
+*.nupkg
+packages/
+.nuget/
+
+# Logs
+
+*.log
+
+# Publish output
+
+publish/
+
+# Docker
+
+docker-compose.override.yml
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# Azure secrets
+
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.local.json
+
+# User Secrets
+
+secrets.json
+
+# Environment files
+
+.env
+.env.*
+
+# Coverage
+
+coverage/
+coverage-results/
+
+# Generated files
+
+Generated/
+wwwroot/lib/
+
+# JetBrains
+
+_ReSharper*/
+*.DotSettings.user
+
+# Temporary files
+
+*.tmp
+*.temp
+
+# Service Bus / Azure local configs
+
+local.settings.json
+
+# Visual Studio Code workspace settings
+
+*.code-workspace
+
+.config
